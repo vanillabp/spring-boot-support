@@ -1,4 +1,11 @@
 ![Draft](./readme/vanillabp-headline.png)
+
+> **VanillaBP 2.0 is here.** This repository is the support library of VanillaBP 1.x. VanillaBP 2.0
+> does not use it any more: its Spring Boot and Quarkus support lives in
+> [vanillabp/adapter-platform-integration](https://github.com/vanillabp/adapter-platform-integration).
+> For a new application, start there. For an application on version 1, read
+> [Migrating from version 1](https://github.com/vanillabp/adapter-platform-integration/wiki/Migrating-from-version-1).
+> This repository still gets bug fixes for the 1.x line.
 # Spring Boot Support
 
 On using Spring Boot for building business processing applications, a couple of patterns can be identified. This module consists of implementations of those patterns as well as classes used by Spring Boot based [VanillaBP](https://www.github.com/vanillabp/spi-for-java) adapters.
