@@ -65,7 +65,7 @@ jobs:
       # a released pom which points at a snapshot cannot be resolved later
       - name: No SNAPSHOT is left
         run: |
-          curl -fsSL -o "$RUNNER_TEMP/release-versions.sh" "https://raw.githubusercontent.com/vanillabp/maven-release-parent/e6c840c50e2ed95412710828df00fa194924edf6/.github/scripts/release-versions.sh"
+          curl -fsSL -o "$RUNNER_TEMP/release-versions.sh" "https://raw.githubusercontent.com/vanillabp/maven-release-parent/main/.github/scripts/release-versions.sh"
           bash "$RUNNER_TEMP/release-versions.sh" no-snapshots
       - name: Build & deploy to Maven Central
         run: |
